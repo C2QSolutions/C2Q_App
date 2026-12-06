@@ -61,7 +61,6 @@
             </li>
           </ul>
         </li>
-        <li><a class="nav-link" href="contact.html" aria-current="page">Contact Us</a></li>
         <li><a class="nav-cta" href="contact.html">Get in Touch</a></li>
       </ul>
     </nav>
@@ -135,6 +134,33 @@
         <div class="note-card reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
           <p><strong>Not sure who to contact?</strong> Write to either team and we'll make sure your message reaches the right people at C2Q Group.</p>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <div>
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Tell us how we can help.</h2>
+            <p class="form-intro">Share your details and query. Your default email app will open with the message addressed to labs@c2q.in.</p>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email ID</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-mobile">Mobile Number</label>
+              <input id="contact-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-query">Query</label>
+              <textarea id="contact-query" name="query" rows="6" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Submit Query</button>
+          </form>
         </div>
       </div>
     </section>

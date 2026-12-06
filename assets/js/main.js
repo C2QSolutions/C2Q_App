@@ -111,6 +111,25 @@
     });
   });
 
+  /* Contact form: compose an e-mail for static-site hosting */
+  var contactForm = document.getElementById("contact-form");
+  if (contactForm) {
+    contactForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var data = new FormData(contactForm);
+      var subject = "New enquiry from " + data.get("name");
+      var body = [
+        "Name: " + data.get("name"),
+        "Email ID: " + data.get("email"),
+        "Mobile Number: " + data.get("mobile"),
+        "",
+        "Query:",
+        data.get("query")
+      ].join("\n");
+      window.location.href = "mailto:labs@c2q.in?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    });
+  }
+
   /* Footer year */
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
